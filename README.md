@@ -1,8 +1,8 @@
 # Gabriel Wong
 
-BSIT student and full-stack developer building practical software for education, commuting, and everyday Philippine use.
+Practical software for studying, commuting, attendance, books, and learning to code. Built and tested end to end.
 
-I work with TypeScript, React, Next.js, Python, FastAPI, Firebase, Supabase, and SQLite. I care about simple interfaces, tested user flows, privacy, accessibility, and reliable deployment.
+I work with TypeScript, React, Next.js, Python, FastAPI, Firebase, Supabase, and SQLite.
 
 ## Problems and projects
 
