@@ -1,6 +1,6 @@
 # Gabriel Wong
 
-Practical software for studying, commuting, attendance, books, and learning to code. Built and tested end to end.
+Practical software for studying, commuting, films, books, and learning to code. Built and tested end to end.
 
 ## Problems and projects
 
@@ -8,7 +8,7 @@ Practical software for studying, commuting, attendance, books, and learning to c
 |---|---|---|
 | Studying and active recall | [Quizify](https://github.com/not-wowmagic/Quizify) | Turns notes, documents, URLs, and photos into interactive AI-generated quizzes. |
 | Metro Manila commuting | [Saan-Punta](https://github.com/not-wowmagic/Saan-Punta) | Compares public transport routes and estimates fares. |
-| School-event attendance | [attendancething](https://github.com/not-wowmagic/attendancething) | Runs offline-first attendance with roster matching and exports. |
+| Finding unavailable Philippine films | [Philippine Unavailable Film Register](https://github.com/not-wowmagic/philippine-unavailable-film-register) | A sourced register of Philippine films with no current legal way to watch, plus a 1,752-title hard-to-find index. |
 | Book discovery | [BookPulse](https://github.com/not-wowmagic/BookPulse) | Combines public data sources, metadata, and trend scoring. |
 | Student assessment | [QuickTest](https://github.com/not-wowmagic/QuickTest) | Supports student, administrator, scoring, and analytics workflows. |
 | Programming education | [DevStack](https://github.com/not-wowmagic/DevStack) | Provides lessons, examples, and an in-browser editor. |
