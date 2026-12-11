@@ -2,8 +2,6 @@
 
 Practical software for studying, commuting, attendance, books, and learning to code. Built and tested end to end.
 
-I work with TypeScript, React, Next.js, Python, FastAPI, Firebase, Supabase, and SQLite.
-
 ## Problems and projects
 
 | Problem | Project | What it does |
@@ -63,25 +61,8 @@ Also built: [Tikoy Pass-Around](https://tikoy-pass-around.gmawong10.workers.dev)
 ![Spotipy](https://img.shields.io/badge/Spotipy-1DB954?style=flat-square&logo=spotify&logoColor=white)
 ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
 
-## How I build
+I use AI tools during development, review the output, verify behavior, and test critical flows before shipping.
 
-I start with a real user problem, keep setup and interfaces simple, and test critical user flows and failure states.
+Open to internships, student collaborations, open-source work, freelance projects, and junior development opportunities.
 
-My projects have given me practical experience with unit and browser testing, CI workflows, accessibility checks, rate limiting, input validation, server-only credentials, SSRF defenses, and privacy-conscious data handling.
-
-I also run Docker-based services through Windows and WSL2 and experiment with hosted and local language models. I use AI tools during development, but I review the output, verify behavior, and make the final design decisions.
-
-## Current focus and availability
-
-I am improving my backend, database, security, and AI evaluation skills while continuing work on Quizify and BookPulse.
-
-I am open to internships, student collaborations, open-source work, freelance projects, and junior development opportunities.
-
-## Outside development
-
-When I am not working on a project, I usually spend time reading, watching films, checking out PC hardware, experimenting with local AI tools, playing games, working out, or listening to music.
-
-## Contact
-
-- GitHub: [@not-wowmagic](https://github.com/not-wowmagic)
-- Email: available through my GitHub profile
+Email: available through my GitHub profile
